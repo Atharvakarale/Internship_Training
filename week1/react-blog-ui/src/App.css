@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: #222;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 24px;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    right: 0;
+    top: 60px;
+    width: 180px;
+    padding: 10px;
+  }
+  .nav-links.show {
+    display: flex;
+  }
+}
+
+/* Main Container */
+.container {
+  padding: 30px;
+}
+
+/* Blog */
+.blog {
+  margin-bottom: 40px;
+}
+
+.post {
+  margin-bottom: 20px;
+}
+
+/* Pricing */
+.pricing h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.pricing-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 260px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.card.popular {
+  border: 2px solid #007bff;
+}
+
+.price {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.card button {
+  padding: 8px 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Footer */
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

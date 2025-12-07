@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans",
+    "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Brighter gradient background with more vibrant colors */
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 50%, #f0fdf4 100%);
+  min-height: 100vh;
+}
+
+/* Custom design tokens for the vibrant professional theme */
+:root {
+  --primary: 166 100% 40%; /* Vibrant emerald teal */
+  --primary-light: 166 100% 50%;
+  --primary-dark: 166 100% 30%;
+
+  --secondary: 48 100% 50%; /* Bright gold */
+  --secondary-light: 48 100% 60%;
+
+  --accent: 168 89% 38%; /* Bright jade */
+
+  --surface: 0 0% 100%; /* Pure white */
+  --surface-light: 210 40% 99%; /* Bright white */
+  --surface-dark: 210 20% 97%; /* Off white */
+
+  --text-primary: 210 20% 10%; /* Deep dark slate */
+  --text-secondary: 210 15% 30%; /* Medium slate */
+  --text-light: 210 10% 50%; /* Light slate */
+
+  --border: 210 20% 90%; /* Light border */
+}
+
+/* Apply design tokens to components */
+@layer base {
+  body {
+    @apply text-[hsl(var(--text-primary))];
+  }
+}
